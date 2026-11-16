@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imtanan · Motion Reel</title><meta name="description" content="Launch videos, explainers and vertical reels for SaaS and AI products."><meta property="og:title" content="Imtanan · Motion graphics for SaaS launches"><meta property="og:image" content="https://imtanan-m.github.io/lumio.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE  occasion: a studio showreel page sent to startup founders
+   IDEA   a screening room: the work plays large, everything else steps back
+   PICTURE the Lumio launch film playing full width, then the reel and explainer side by side
+   COLOUR ink ground in both themes, paper text, the films' own violet, orange and blue as accents
+   TYPE   Inter Tight 800 display + Inter Tight text
+   LAYOUT laptop: name and offer across the top, film beneath full width; phone: name, film, then cards */
+:root{color-scheme:dark;--bg:#0b0b10;--ink:#f2f1ec;--mute:#a3a29b;--line:#26262e;--card:#14141b;--vio:#7c5cff;--org:#ff4f1a;--blu:#2f47ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Inter Tight',system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header.band{padding-bottom:clamp(20px,3vw,36px)}
+.top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(20px,4vw,64px);align-items:end}
+h1{font-size:clamp(36px,5.2vw,64px);line-height:1.04;letter-spacing:-.03em;font-weight:800;margin:0;text-wrap:balance}
+.lede{margin:0;color:var(--mute);font-size:17px;max-width:46ch}
+.lede b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--ink)}
+.film{position:relative;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.film video{display:block;width:100%;height:auto;background:#000}
+.cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;margin-top:14px}
+.cap h2{font-size:22px;letter-spacing:-.02em;margin:0;font-weight:700}
+.cap p{margin:0;color:var(--mute);font-size:15px}
+.meta{white-space:nowrap;color:var(--mute);font-size:14px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;vertical-align:0}
+.pair{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1.38fr);gap:clamp(16px,3vw,40px);align-items:start}
+.pair .film.v{max-width:420px}
+.note{font-size:14px;color:var(--mute);margin:18px 0 0}
+.offer{background:var(--ink);color:#0b0b10}
+.offer h2{font-size:clamp(30px,3.6vw,44px);line-height:1.05;letter-spacing:-.03em;margin:0 0 8px;font-weight:800}
+.offer .sub{margin:0 0 28px;color:#4a4a52;max-width:60ch}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{border-radius:16px;padding:22px;background:#fff;border:1px solid #e1dfd8}
+.card h3{margin:10px 0 6px;font-size:21px;letter-spacing:-.02em}
+.card p{margin:0;color:#4a4a52;font-size:15.5px}
+.card .len{font-weight:600;color:#0b0b10;font-size:14px}
+.sw{height:8px;border-radius:4px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px;counter-reset:s}
+.steps div{border-top:2px solid #0b0b10;padding-top:12px}
+.steps b{display:block;font-size:18px;margin-bottom:4px}
+.steps span{color:#4a4a52;font-size:15.5px}
+footer.band{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;color:var(--mute);font-size:15px}
+footer b{color:var(--ink)}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.pair{grid-template-columns:minmax(0,1fr)}.pair .film.v{max-width:360px;margin:0 auto}}
+@media(max-width:700px){.cards,.steps{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){video{animation:none}}
+</style></head>
+<body>
+<header class="band"><div class="wrap top">
+ <div><h1>Launch videos for SaaS and AI products</h1>
+  <div class="tags"><span>Product launch films</span><span>Explainers</span><span>Vertical reels</span><span>UI animation</span><span>Sound design</span></div></div>
+ <p class="lede">I'm <b>Imtanan</b>, a video editor with three years of client work. I make motion-graphics videos for software startups: your product's UI rebuilt and animated, kinetic type, and sound, with no stock footage.</p>
+</div></header>
+
+<main>
+<section class="band" style="padding-top:0"><div class="wrap">
+ <div class="film"><video src="Lumio_Launch_16x9_v2.mp4" poster="lumio.jpg" controls playsinline muted autoplay loop preload="metadata"></video></div>
+ <div class="cap"><div><h2><span class="dot" style="background:var(--vio)"></span>Lumio: product launch film</h2><p>A question typed live, the answer drawn as a chart, then the brand close. Dark glass UI.</p></div><span class="meta">16:9 · 30 s · 60 fps</span></div>
+</div></section>
+
+<section class="band" style="padding-top:8px"><div class="wrap pair">
+ <div><div class="film v"><video src="VEXA_Reel_9x16.mp4" poster="vexa.jpg" controls playsinline muted loop preload="metadata"></video></div>
+  <div class="cap"><div><h2><span class="dot" style="background:var(--org)"></span>VEXA: launch reel</h2><p>Beat-cut promo for Instagram, TikTok and LinkedIn.</p></div><span class="meta">9:16 · 15 s</span></div></div>
+ <div><div class="film"><video src="Docket_Explainer_16x9.mp4" poster="docket.jpg" controls playsinline muted loop preload="metadata"></video></div>
+  <div class="cap"><div><h2><span class="dot" style="background:var(--blu)"></span>Docket: one-take explainer</h2><p>One object travels through the whole workflow, then the camera pulls back to show it all. Loops seamlessly for a website hero.</p></div><span class="meta">16:9 · 12 s loop</span></div>
+  <p class="note">All three are spec pieces: Lumio, VEXA and Docket are made-up brands, built to show the style. Sound effects are CC0; the music is original.</p></div>
+</div></section>
+
+<section class="band offer"><div class="wrap">
+ <h2>What I can make for your launch</h2>
+ <p class="sub">Each video is built from your real product screens and your brand colours and fonts. You get a 16:9 master and a 9:16 cut.</p>
+ <div class="cards">
+  <div class="card"><div class="sw" style="background:var(--vio)"></div><h3>Launch film</h3><p class="len">30 to 45 seconds</p><p>For launch day, Product Hunt and your homepage. Your product shown working, then the call to action.</p></div>
+  <div class="card"><div class="sw" style="background:var(--org)"></div><h3>Social reels</h3><p class="len">10 to 20 seconds</p><p>Fast, beat-cut clips for LinkedIn, X and paid social, built to work with the sound off.</p></div>
+  <div class="card"><div class="sw" style="background:var(--blu)"></div><h3>Explainer loop</h3><p class="len">10 to 30 seconds</p><p>Your workflow in one continuous shot. Works as a website hero or at the top of a sales deck.</p></div>
+ </div>
+ <div class="steps">
+  <div><b>1. Send your site</b><span>Your link and the one thing people should remember.</span></div>
+  <div><b>2. Free 10-second concept</b><span>A short piece in your brand so you can judge the style before paying.</span></div>
+  <div><b>3. Full video</b><span>Your changes, then the final files in every size you need.</span></div>
+ </div>
+</div></section>
+</main>
+
+<footer class="band"><span><b>Imtanan</b>, motion design for software</span><span>To start, reply to the email this link came in.</span></footer>
+</body></html>
